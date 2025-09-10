@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>きりぬきテスト</title>
+  <style>
+    body {
+      font-family: sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #fffaf4;
+      color: #333;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 12px 16px;
+      background: #ff8c42;
+      color: #fff;
+      z-index: 1000;
+    }
+    .logo { font-size: 18px; font-weight: bold; }
+    nav { display: flex; gap: 8px; }
+    nav a {
+      text-decoration: none;
+      color: #fff;
+      font-size: 14px;
+      padding: 6px 10px;
+      border: 1px solid #fff;
+      border-radius: 5px;
+      transition: background 0.3s;
+    }
+    nav a:hover { background: #fff; color: #ff8c42; }
+
+    /* トップ画像 */
+    .top-image img {
+      width: 90%;
+      margin: 15px auto;
+      display: block;
+      border-radius: 10px;
+      box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+    }
+
+    /* お知らせ欄 */
+    .notice {
+      width: 90%;
+      margin: 15px auto;
+      border-radius: 8px;
+      background: #fff3e6;
+      padding: 15px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+
+    h2 {
+      font-size: 16px;
+      margin: 20px 10px 10px;
+      color: #ff8c42;
+      border-left: 4px solid #ff8c42;
+      padding-left: 8px;
+    }
+
+    /* グリッド */
+    .grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+      width: 90%;
+      margin: auto;
+    }
+    .grid img {
+      width: 100%;
+      height: 240px;
+      object-fit: cover;
+      border-radius: 10px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+
+    footer {
+      margin-top: 30px;
+      padding: 20px;
+      text-align: center;
+      border-top: 1px dashed #aaa;
+      background: #fff;
+    }
+    .sns-links {
+      display: flex;
+      justify-content: center;
+      gap: 15px;
+      margin-top: 10px;
+    }
+    .sns-links a {
+      display: inline-block;
+      width: 40px;
+      height: 40px;
+      background: #ff8c42;
+      border-radius: 50%;
+      line-height: 40px;
+      text-align: center;
+      text-decoration: none;
+      color: #fff;
+      font-size: 14px;
+      transition: transform 0.2s, background 0.3s;
+    }
+    .sns-links a:hover { background: #e6732f; transform: scale(1.1); }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">🍊 きりぬきテスト</div>
+    <nav>
+      <a href="#">紹介</a>
+      <a href="#">柑橘紹介</a>
+      <a href="#">販売ページ</a>
+      <a href="#">問い合わせ</a>
+    </nav>
+  </header>
+
+  <!-- トップ画像 -->
+  <div class="top-image">
+    <img src="image/top.jpg" alt="トップ画像">
+  </div>
+
+  <!-- お知らせ -->
+  <div class="notice">✨ お知らせがここに入ります ✨<br>
+
+  2025年9月より、新しい柑橘「極早生みかん」の販売を開始しました！
+  ご注文は販売ページからお願いします 🍊
+  </div>
+
+  <!-- 今が旬の柑橘 -->
+  <h2>今が旬の柑橘</h2>
+  <div class="grid">
+    <img src="image/1.jpg" alt="柑橘1">
+    <img src="image/2.jpg" alt="柑橘2">
+    <img src="image/3.jpg" alt="柑橘3">
+    <img src="image/4.jpg" alt="柑橘4">
+  </div>
+
+  <!-- もうすぐ旬の柑橘 -->
+  <h2>もうすぐ旬の柑橘</h2>
+  <div class="grid">
+    <img src="image/5.jpg" alt="柑橘5">
+    <img src="image/6.jpg" alt="柑橘6">
+  </div>
+
+  <footer>
+    <p>© お店の名前</p>
+    <div class="sns-links">
+      <a href="#">バ</a>
+      <a href="#">ン</a>
+      <a href="#">X</a>
+    </div>
+  </footer>
+</body>
+</html>
